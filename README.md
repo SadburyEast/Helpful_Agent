@@ -24,8 +24,8 @@ plan_queries --> search --> synthesize --> reflect --> sufficient --> finalize -
 
 ### Design choices
 - **Typed state** (`state.py`) — every node's inputs/outputs are explicit
-- **Config isolated** (`config.py`) — no magic numbers/strings buried in
-  node logic; fails fast with a clear error if `TAVILY_API_KEY` is missing.
+- **Config isolated** (`config.py`) — no magic numbers or strings buried in
+  node logic; fails fast with error if `TAVILY_API_KEY` is missing.
 - **Tool call isolated** (`tools.py`) — Tavily's response shape only needs
   to be understood in one place, and a failed query degrades gracefully
   instead of crashing the whole run.
